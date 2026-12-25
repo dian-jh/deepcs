@@ -1,0 +1,32 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.25rem 0.65rem;
+  margin: 0.25rem 0.35rem 0.25rem 0;
+  border-radius: 6px;
+  border: 1px solid var(--ifm-toc-border-color);
+  background: var(--ifm-background-surface-color);
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.8rem;
+  text-decoration: none !important;
+  color: var(--ifm-font-color-base);
+}
+
+.badge:hover {
+  border-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+}
+
+.repo {
+  font-weight: 700;
+  color: var(--ifm-color-primary);
+}
+
+.path {
+  opacity: 0.9;
+}
+
+.arrow {
+  opacity: 0.6;
+}

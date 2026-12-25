@@ -1,0 +1,51 @@
+.figure {
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+.img {
+  max-width: 100%;
+  border-radius: 8px;
+  border: 1px solid var(--ifm-toc-border-color);
+  background: var(--ifm-card-background-color);
+}
+
+.zoomable {
+  cursor: zoom-in;
+}
+
+.caption {
+  margin-top: 0.55rem;
+  font-size: 0.85rem;
+  color: var(--ifm-color-emphasis-600);
+}
+
+[data-theme='dark'] .invertDark {
+  filter: invert(0.9) hue-rotate(180deg);
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(15, 23, 42, 0.86);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  cursor: zoom-out;
+}
+
+.modalImg {
+  max-width: 92vw;
+  max-height: 84vh;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.modalCaption {
+  margin-top: 0.75rem;
+  color: #e2e8f0;
+  font-size: 0.9rem;
+}

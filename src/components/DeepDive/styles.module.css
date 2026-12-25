@@ -1,0 +1,19 @@
+.details {
+  margin: 1.25rem 0;
+  border: 1px solid var(--ifm-toc-border-color);
+  border-left: 4px solid var(--ifm-color-primary);
+  border-radius: 8px;
+  background: var(--ifm-background-surface-color);
+}
+
+.summary {
+  padding: 0.75rem 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  user-select: none;
+}
+
+.content {
+  padding: 0.25rem 1rem 0.9rem;
+  border-top: 1px solid var(--ifm-toc-border-color);
+}
